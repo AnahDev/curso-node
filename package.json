@@ -1,0 +1,17 @@
+{
+  "name": "bases-node",
+  "version": "0.0.1",
+  "description": "Tabla de multiplicar con archivo de texto",
+  "license": "ISC",
+  "author": "Ana Santamaria",
+  "type": "commonjs",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "base": "node app --n=5"
+  },
+  "dependencies": {
+    "colors": "^1.4.0",
+    "yargs": "^18.0.0"
+  }
+}
